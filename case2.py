@@ -32,7 +32,7 @@ def count_comments(comments):
     for c in comments:
         total += 1
         if "replies" in c:
-            total += count_comments(c["eplies"])
+            total += count_comments(c["replies"])
     return total
 
 
